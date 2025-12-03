@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InsightVista – Smart Data Analytics Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">Insight<span>Vista</span></div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="btn-outline">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Turn Raw Data into <span class="accent">Actionable Insights</span></h1>
+        <p>
+          InsightVista helps growing businesses centralize, visualize, and analyze their data 
+          so they can make better decisions in real time.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Request a Demo</a>
+          <a href="#features" class="btn-secondary">View Features</a>
+        </div>
+        <div class="hero-meta">
+          <span>⚡ Setup in under 10 minutes</span>
+          <span>🔒 Enterprise-grade security</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Live Analytics Snapshot</h3>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-label">Daily Active Users</span>
+            <span class="stat-value" data-target="1284">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Conversion Rate</span>
+            <span class="stat-value" data-target="7.3">0</span><span class="stat-unit">%</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Revenue (Today)</span>
+            <span class="stat-value" data-target="84210">0</span><span class="stat-unit">₹</span>
+          </div>
+        </div>
+        <p class="hero-card-note">Demo values auto-refresh to simulate real-time analytics.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2 class="section-title">Powerful Features for Modern Teams</h2>
+      <p class="section-subtitle">
+        Everything you need to collect, clean, and visualize your business data in one place.
+      </p>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Unified Data Pipelines</h3>
+          <p>
+            Connect databases, spreadsheets, CRMs, and marketing tools to keep all your data in sync.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Interactive Dashboards</h3>
+          <p>
+            Build drag-and-drop dashboards with filters, charts, and real-time KPIs.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Smart Alerts</h3>
+          <p>
+            Get notified instantly when metrics cross critical thresholds or unusual patterns appear.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Role-Based Access</h3>
+          <p>
+            Control who sees what with fine-grained roles for analysts, executives, and clients.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how-it-works" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">How InsightVista Works</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <span class="step-badge">1</span>
+          <h3>Connect your data sources</h3>
+          <p>
+            Plug in MySQL, PostgreSQL, Google Sheets, and APIs using our guided connectors.
+          </p>
+        </div>
+        <div class="step">
+          <span class="step-badge">2</span>
+          <h3>Model and clean your data</h3>
+          <p>
+            Define metrics, apply transformations, and handle missing values without writing complex code.
+          </p>
+        </div>
+        <div class="step">
+          <span class="step-badge">3</span>
+          <h3>Visualize and share insights</h3>
+          <p>
+            Build dashboards and share them securely with your team or clients in one click.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Starter</h3>
+          <p class="price">₹999<span>/month</span></p>
+          <ul>
+            <li>Up to 3 data sources</li>
+            <li>Basic dashboards</li>
+            <li>Email support</li>
+          </ul>
+          <button class="btn-primary-outline">Choose Starter</button>
+        </div>
+        <div class="pricing-card featured">
+          <h3>Growth</h3>
+          <p class="price">₹2,999<span>/month</span></p>
+          <ul>
+            <li>Unlimited data sources</li>
+            <li>Advanced dashboards</li>
+            <li>Smart alerts</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn-primary">Most Popular</button>
+        </div>
+        <div class="pricing-card">
+          <h3>Enterprise</h3>
+          <p class="price">Let’s Talk</p>
+          <ul>
+            <li>Custom SLAs</li>
+            <li>On-prem / VPC deployment</li>
+            <li>Dedicated success manager</li>
+          </ul>
+          <button class="btn-primary-outline">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Teams get results with InsightVista</h2>
+      <div class="cards-grid">
+        <article class="card card-quote">
+          <p>
+            “We reduced our weekly reporting time by 70% after switching to InsightVista.”
+          </p>
+          <span class="quote-author">— Growth Lead, E-Commerce Brand</span>
+        </article>
+        <article class="card card-quote">
+          <p>
+            “Our leadership finally has a single source of truth for all key metrics.”
+          </p>
+          <span class="quote-author">— COO, SaaS Startup</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">Request a Personalized Demo</h2>
+        <p class="section-subtitle">
+          Share a few details and we’ll get back to you within 24 hours with a tailored walkthrough.
+        </p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label for="email">Work Email</label>
+          <input id="email" type="email" placeholder="you@company.com">
+        </div>
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input id="company" type="text" placeholder="Company name">
+        </div>
+        <div class="form-group">
+          <label for="message">What do you want to track?</label>
+          <textarea id="message" rows="4" placeholder="Describe your main metrics and data sources"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Submit</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top">↑</button>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <span>© 2025 InsightVista Analytics</span>
+      <span>Built by Aditya Singh</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
